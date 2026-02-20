@@ -100,3 +100,13 @@ pre-commit run --all-files
 ## License
 
 Apache License 2.0. See `LICENSE`.
+
+## 👨‍🔬 Authors
+
+**Byeongjin Kwon** (@kakaka79da)  
+Muon–QPS correlation modeling, statistical simulation framework
+
+**Minho Kang** (@kakaka79da)  
+Quantum system architecture, experimental design and research direction
+
+This project is intended for research use and academic development.
